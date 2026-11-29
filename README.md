@@ -1,5 +1,13 @@
 # Loja do Kiwi
 
+> **A loja mudou para a Lojinha Pronta** e abre em <https://www.lojadokiwi.com.br>
+> (loja `kiwi` da plataforma). O GitHub Pages deste repositório só serve
+> `lojadokiwi.com.br` sem www, com páginas que levam para o mesmo caminho no www;
+> lá, a plataforma leva cada endereço antigo para a página nova. Produtos novos da
+> fábrica entram pela importação da Lojinha Pronta (**Actions → Importar loja**
+> no repo `app.lojinhapronta`), não mais pelo `produtos-proprios.js`. O resto deste
+> README descreve o site antigo.
+
 Loja de materiais digitais para imprimir — kits de atividades, materiais pedagógicos,
 cursos e lembrancinhas em PDF.
 
