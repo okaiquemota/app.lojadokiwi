@@ -12,3 +12,6 @@
 @font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; src: url('DMSerifDisplay-400i.ttf') format('truetype'); }
 @font-face { font-family: 'DM Serif Display'; font-style: normal; font-weight: 400; src: url('DMSerifDisplay-400.ttf') format('truetype'); }
 @font-face { font-family: 'Patrick Hand'; font-style: normal; font-weight: 400; src: url('PatrickHand-400.ttf') format('truetype'); }
+/* Andika (SIL, licença OFL): fonte feita para alfabetização — I, l e 1 bem diferentes. */
+@font-face { font-family: 'Andika'; font-style: normal; font-weight: 400; src: url('Andika-400.woff2') format('woff2'); }
+@font-face { font-family: 'Andika'; font-style: normal; font-weight: 700; src: url('Andika-700.woff2') format('woff2'); }

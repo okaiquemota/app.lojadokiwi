@@ -390,7 +390,73 @@
         ],
         "ordem": 14
       }
+    },
+    "alfabeto-divertido": {
+      "nome": "Alfabeto Divertido",
+      "precoCentavos": 1290,
+      "imagem": "https://lojadokiwi.com.br/imagens/alfabeto-divertido.webp",
+      "paginas": 30,
+      "arquivos": [
+        {
+          "chave": "produtos/alfabeto-divertido/alfabeto-divertido-loja-do-kiwi-6741f4224c.pdf",
+          "nome": "alfabeto-divertido-loja-do-kiwi.pdf",
+          "local": "fabrica/saida/alfabeto-divertido/alfabeto-divertido-loja-do-kiwi.pdf",
+          "bytes": 2276047
+        }
+      ],
+      "site": {
+        "id": "alfabeto-divertido",
+        "checkout": "loja",
+        "nome": "Alfabeto Divertido",
+        "subtitulo": "Traçar, Colorir e Ler de A a Z",
+        "categoria": "educacao",
+        "categoriaNome": "Educação",
+        "preco": "R$ 12,90",
+        "imagem": "imagens/alfabeto-divertido.webp",
+        "imagemAlt": "Páginas do Alfabeto Divertido: letra A com abacaxi para colorir, traçado pontilhado e palavra para escrever",
+        "galeria": [
+          "imagens/alfabeto-divertido-p3.webp",
+          "imagens/alfabeto-divertido-p4.webp",
+          "imagens/alfabeto-divertido-p14.webp",
+          "imagens/alfabeto-divertido-p29.webp",
+          "imagens/alfabeto-divertido-p30.webp"
+        ],
+        "paginas": 30,
+        "mostrarNaInicial": true,
+        "textoCompra": "Comprar e baixar agora",
+        "textoSeguro": "Pix ou cartão pelo Mercado Pago · download na hora",
+        "descricao": "30 páginas de alfabetização para crianças de 4 a 6 anos: uma página para cada letra de A a Z, com traçado pontilhado da letra maiúscula e minúscula, desenho para colorir, letra para encontrar e palavra para escrever. Com cartaz do alfabeto e certificado.",
+        "descricaoDetalhada": "Cada letra ganha uma página completa e no mesmo formato, para a criança criar rotina e ganhar autonomia: ela conhece a letra com uma palavra e um desenho, treina o traçado da maiúscula e da minúscula seguindo as setas, pinta o desenho, procura a letra no meio das outras e escreve a palavra. Letras grandes, pontilhado fácil de seguir e desenhos simples para colorir. Ótimo para a pré-escola, para o reforço em casa e para as férias.",
+        "itens": [
+          "26 páginas, uma para cada letra de A a Z",
+          "Letras para cobrir, maiúscula e minúscula",
+          "Desenho para colorir em cada letra",
+          "Atividade \"encontre a letra\" em cada página",
+          "Palavra pontilhada para escrever",
+          "Cartaz do alfabeto para colorir e pendurar",
+          "Certificado \"Eu conheço o alfabeto\"",
+          "Página com dicas para pais e professores"
+        ],
+        "idealPara": [
+          "Crianças de 4 a 6 anos na pré-escola",
+          "Professores de educação infantil (alinhado à BNCC)",
+          "Reforço da alfabetização em casa",
+          "Férias e momentos sem tela"
+        ],
+        "comoUsar": [
+          "Clique em \"Comprar e baixar agora\" e pague com Pix ou cartão.",
+          "Assim que o pagamento for aprovado, o botão de download aparece na tela.",
+          "Imprima em casa ou na gráfica, quantas vezes precisar."
+        ],
+        "observacoes": [
+          "Imprima só as letras que for trabalhar na semana.",
+          "Dica: plastifique a página e use caneta de quadro branco para treinar várias vezes.",
+          "Produto digital: nenhum item físico será enviado.",
+          "Arquivo PDF tamanho A4 com 30 páginas. Abre no celular, no computador e na gráfica."
+        ],
+        "ordem": 20
+      }
     }
   },
-  "atualizadoEm": "2026-12-01T17:48:00.140Z"
+  "atualizadoEm": "2026-12-04T16:47:11.003Z"
 }
