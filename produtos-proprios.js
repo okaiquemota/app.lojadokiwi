@@ -57,6 +57,110 @@ window.produtosLojadoKiwi = [
     "ordem": 10
   },
   {
+    "id": "kit-ceia-de-natal",
+    "checkout": "loja",
+    "nome": "Kit Ceia de Natal",
+    "subtitulo": "Mesa Posta, Jogos e Lembranças",
+    "categoria": "festas",
+    "categoriaNome": "Festas e Eventos",
+    "preco": "R$ 12,90",
+    "imagem": "imagens/kit-ceia-de-natal.webp",
+    "imagemAlt": "Páginas do Kit Ceia de Natal: cardápio, marcadores de lugar, cartas de conversa e bingo da ceia",
+    "galeria": [
+      "imagens/kit-ceia-de-natal-p3.webp",
+      "imagens/kit-ceia-de-natal-p4.webp",
+      "imagens/kit-ceia-de-natal-p6.webp",
+      "imagens/kit-ceia-de-natal-p8.webp",
+      "imagens/kit-ceia-de-natal-p12.webp"
+    ],
+    "paginas": 14,
+    "mostrarNaInicial": true,
+    "textoCompra": "Comprar e baixar agora",
+    "textoSeguro": "Pix ou cartão pelo Mercado Pago · download na hora",
+    "descricao": "Kit para deixar a ceia de Natal mais bonita e animada: cardápio para preencher, marcadores de lugar, plaquinhas de comida, cartas de conversa, bingo da ceia, cartões de gratidão, tags de lembrancinha e checklist do anfitrião.",
+    "descricaoDetalhada": "Transforme a ceia em um momento que a família vai lembrar. O kit tem tudo para a mesa posta (cardápio, marcadores de lugar e plaquinhas para identificar os pratos), brincadeiras que juntam avós, adultos e crianças (cartas de conversa e bingo da ceia), cartões de gratidão para ler antes do brinde e tags para as lembrancinhas. E o checklist do anfitrião ajuda a organizar as compras e o preparo, do dia 22 até a hora de servir.",
+    "itens": [
+      "Cardápio da ceia para preencher (2 modelos)",
+      "12 marcadores de lugar para dobrar",
+      "12 plaquinhas para identificar os pratos",
+      "36 cartas de conversa para a mesa",
+      "Bingo da Ceia: 6 cartelas e fichas de sorteio",
+      "8 cartões de gratidão para ler antes do brinde",
+      "12 tags de lembrancinha \"Feliz Natal\"",
+      "Checklist do anfitrião (compras e preparo)",
+      "2 plaquinhas para fotos"
+    ],
+    "idealPara": [
+      "Quem vai receber a família na noite de Natal",
+      "Ceias com crianças, avós e muita gente na mesa",
+      "Confraternizações de igreja, escola e empresa",
+      "Quem quer uma mesa bonita gastando pouco"
+    ],
+    "comoUsar": [
+      "Clique em \"Comprar e baixar agora\" e pague com Pix ou cartão.",
+      "Assim que o pagamento for aprovado, o botão de download aparece na tela.",
+      "Imprima em casa ou na gráfica, quantas vezes precisar."
+    ],
+    "observacoes": [
+      "Para marcadores, plaquinhas e tags, prefira papel 180 g.",
+      "Produto digital: nenhum item físico será enviado.",
+      "Arquivo PDF tamanho A4 com 14 páginas. Abre no celular, no computador e na gráfica."
+    ],
+    "ordem": 12
+  },
+  {
+    "id": "kit-reveillon-2027",
+    "checkout": "loja",
+    "nome": "Kit Réveillon 2027",
+    "subtitulo": "Retrospectiva, Metas e Brincadeiras da Virada",
+    "categoria": "festas",
+    "categoriaNome": "Festas e Eventos",
+    "preco": "R$ 9,90",
+    "imagem": "imagens/kit-reveillon-2027.webp",
+    "imagemAlt": "Páginas do Kit Réveillon 2027: retrospectiva de 2026, metas de 2027, bingo da virada e plaquinhas para fotos",
+    "galeria": [
+      "imagens/kit-reveillon-2027-p3.webp",
+      "imagens/kit-reveillon-2027-p4.webp",
+      "imagens/kit-reveillon-2027-p7.webp",
+      "imagens/kit-reveillon-2027-p9.webp",
+      "imagens/kit-reveillon-2027-p13.webp"
+    ],
+    "paginas": 15,
+    "mostrarNaInicial": true,
+    "textoCompra": "Comprar e baixar agora",
+    "textoSeguro": "Pix ou cartão pelo Mercado Pago · download na hora",
+    "descricao": "Kit para a virada de ano com a família e os amigos: retrospectiva de 2026, metas de 2027, carta para abrir no fim do ano, 12 cartões de desejos, bingo da virada, jogo de previsões, tags de lembrancinha e plaquinhas para fotos.",
+    "descricaoDetalhada": "Faça da virada um momento de olhar para trás com carinho e para frente com vontade. Cada pessoa preenche a retrospectiva de 2026 e as metas de 2027, escreve uma carta para abrir só no próximo Réveillon e guarda 12 desejos para o ano novo. Para animar a espera da meia-noite, tem o bingo da virada e o jogo de previsões da família. E as plaquinhas garantem as fotos mais divertidas da festa.",
+    "itens": [
+      "Retrospectiva 2026: o ano em 12 perguntas",
+      "Metas 2027 por área da vida",
+      "Carta para o eu do futuro e envelope para montar",
+      "12 cartões de desejos para o ano novo",
+      "Bingo da Virada: 6 cartelas e fichas de sorteio",
+      "Previsões para 2027: jogo da família",
+      "12 tags de lembrancinha \"Feliz 2027\"",
+      "Contagem regressiva para pendurar",
+      "4 plaquinhas divertidas para fotos"
+    ],
+    "idealPara": [
+      "Virada de ano em família ou com amigos",
+      "Festas de Réveillon com crianças e adultos",
+      "Quem gosta de começar o ano com metas no papel",
+      "Professores e grupos na volta às aulas"
+    ],
+    "comoUsar": [
+      "Clique em \"Comprar e baixar agora\" e pague com Pix ou cartão.",
+      "Assim que o pagamento for aprovado, o botão de download aparece na tela.",
+      "Imprima em casa ou na gráfica, quantas vezes precisar."
+    ],
+    "observacoes": [
+      "Para as plaquinhas e tags, prefira papel 180 g.",
+      "Produto digital: nenhum item físico será enviado.",
+      "Arquivo PDF tamanho A4 com 15 páginas. Abre no celular, no computador e na gráfica."
+    ],
+    "ordem": 14
+  },
+  {
     "id": "planner-2027",
     "checkout": "loja",
     "nome": "Planner 2027",
